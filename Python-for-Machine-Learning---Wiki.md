@@ -38,7 +38,9 @@ Libraries used for Machine Learning
 `model = DecisionTreeClassifier()`
 `model.fit(X_train, Y_train)`
 `predictions = model.predict(X_test)`
-`score = accuracy_score(Y_test, predictions) #Return an score to measure the accuracy of the script`
+`score = accuracy_score(Y_test, predictions) #Return a score to measure the accuracy of the script.`
+
+The file Used to create this model is available in Google Drive Link here! 
 
 
 
