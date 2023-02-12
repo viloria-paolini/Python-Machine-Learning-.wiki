@@ -77,7 +77,7 @@ Example of Implementation:
 The file Used to create this model is available in [here!](https://drive.google.com/file/d/1KY_dw81E09dgwE0W5Y50FKr14i8L1Ly8/view?usp=share_link)
 
 
-Deploying machine learning models is a critical step in the machine learning process. It allows organizations to make use of their models in production, and to share them with others. Python provides a range of tools and libraries for deploying machine learning models, including
+Deploying machine learning models is a critical step in the machine learning process. It allows organizations to make use of their models in production, and to share them with others. Python provides a range of tools and libraries for deploying machine learning models.
 
 
 
